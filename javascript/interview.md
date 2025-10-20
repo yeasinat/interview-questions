@@ -26,6 +26,11 @@ JavaScript has **primitive** & **composite** data types.
 
 ### Notable characteristics
 
- - **Dynamically-typed**
- - **Data type coercion**
+ - **Dynamically-typed** ( _data type can be changed at execution time_ )
+ - **Data type coercion** ( _happens when operations involving different data **types**_ )
  - **Implicit type conversions**
+
+ ## 2. What is the difference between _null_ and _undefined_?
+
+ **undefined**: When a variable is declared but never assigned value to it.
+ **null**: Defining the value as `null/absent`
